@@ -1,0 +1,6 @@
+gradio==6.19.0
+requests>=2.31
+pillow>=10.0
+# Optional: renders the workflow graph as a DAG image. If the `dot` binary is
+# absent (see packages.txt), the Space degrades gracefully to a Mermaid diagram.
+graphviz>=0.20
