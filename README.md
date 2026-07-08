@@ -7,6 +7,7 @@ sdk: gradio
 sdk_version: 6.19.0
 app_file: app.py
 pinned: false
+license: mit
 short_description: Drop a ComfyUI image → recover its full workflow lineage
 ---
 
@@ -114,4 +115,4 @@ with environment variables (set these as Space **Variables**/**Secrets**):
 
 ## License
 
-TBD before public launch — see DEPLOY.md.
+MIT — see [LICENSE](LICENSE).

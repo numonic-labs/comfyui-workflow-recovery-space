@@ -85,9 +85,14 @@ Humans post these; the node repo + landing page must exist first (they're on the
 
 ## Pre-public checklist (mirror of #421 gates)
 
-- [ ] `ip-disclosure-review` passed — no internal paths or capability codes ship.
-      (Product/brand strings are confined to `config.py`, `README.md`, this file.)
-- [ ] Node repo exists under `github.com/numonic-labs`; CTA links point at it.
+- [x] `ip-disclosure-review` passed (2026-07-08) — no internal paths or capability
+      codes ship. (Product/brand strings are confined to `config.py`, `README.md`,
+      this file.)
+- [x] This demo Space repo is public at `github.com/numonic-labs/comfyui-workflow-recovery-space`.
+      A *separate* repo is still needed for the actual ComfyUI custom-node package
+      (Registry-distributable, per SDR-008 §3.3) — not this repo, per the
+      Space-only scope decision. CTA links (`INSTALL_NODE_URL`) still point at a
+      placeholder until that repo exists.
 - [ ] Backend decision made (`INSPECT_ENDPOINT_URL` set, or standalone accepted).
 - [ ] HF org chosen and Space created there.
-- [ ] License chosen (see README "License: TBD").
+- [x] License chosen: **MIT** — see [LICENSE](LICENSE).
